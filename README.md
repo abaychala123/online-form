@@ -13,8 +13,8 @@ Pulse is a one-to-one chat app in plain HTML, CSS, and JavaScript. Accounts, pro
 7. Paste them into `js/config.js`:
 
 ```js
-export const SUPABASE_URL = "https://YOUR_PROJECT_REF.supabase.co";
-export const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+export const SUPABASE_URL = "https://https://zhffxmjirswydezlrxsq.supabase.co/rest/v1/_REF.supabase.co";
+export const SUPABASE_ANON_KEY = "sb_publishable_KWxwWAx69QFcGxBEOwTb8A_bqDUVYOy";
 ```
 
 Use the public key only. The service-role key bypasses Row Level Security and must stay out of this project.
