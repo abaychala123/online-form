@@ -13,7 +13,7 @@ Pulse is a one-to-one chat app in plain HTML, CSS, and JavaScript. Accounts, pro
 7. Paste them into `js/config.js`:
 
 ```js
-export const SUPABASE_URL = "https://https://zhffxmjirswydezlrxsq.supabase.co/rest/v1/_REF.supabase.co";
+export const SUPABASE_URL = "[https://https://zhffxmjirswydezlrxsq.supabase.co/rest/v1/_REF.supabase.co](https://zhffxmjirswydezlrxsq.supabase.co/rest/v1/)";
 export const SUPABASE_ANON_KEY = "sb_publishable_KWxwWAx69QFcGxBEOwTb8A_bqDUVYOy";
 ```
 
